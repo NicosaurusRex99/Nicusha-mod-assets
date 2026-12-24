@@ -1,6 +1,7 @@
 {
 	"homepage": "https://minecraft.curseforge.com/projects/fun-tnt/files",
 	"promos": {
+		"26.4.1-latest": "2.15",
 		"26.3-latest": "2.14"
 	}
 }
