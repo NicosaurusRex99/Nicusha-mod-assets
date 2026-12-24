@@ -1,6 +1,8 @@
 {
 	"homepage": "https://minecraft.curseforge.com/projects/maize-mod/files",
 	"promos": {
+		"26.4.1-latest": "1.0.2",
+		"26.4.1-recommended": "1.0.2"
 		"26.3-latest": "1.0.1",
 		"26.3-recommended": "1.0.1"
 		"26.2-latest": "1.0.0",
